@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Random Book</title>
+  <script>
+    const urls = [
+      "https://austin.bibliocommons.com/v2/record/S67C2073485",
+      "https://austin.bibliocommons.com/v2/record/S67C1882069",
+      "https://austin.bibliocommons.com/v2/record/S980C5077034"
+    ];
+    const randomUrl = urls[Math.floor(Math.random() * urls.length)];
+    window.location.href = randomUrl;
+  </script>
+</head>
+<body>
+  Redirecting to your random book...
+</body>
+</html>
